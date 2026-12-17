@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # Amer Karim Sequences and Series Calculator
 
 Arithmetic and geometric sequences for secondary-school maths: the nth term, the sum of the first n terms, the infinite geometric sum, recovering the common difference or ratio from two terms, and telling which kind of sequence a list is.
